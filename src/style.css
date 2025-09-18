@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --likelion: lime;
+}
+
+/* 사용자 정의 변수 활용 */
+@theme {
+  --color-likelion: #ffa500;
+}
